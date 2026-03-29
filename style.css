@@ -3,6 +3,15 @@
   padding: 0;
 }
 
+.welcome {
+  text-align: center;
+  font-size: 36px;
+  margin: 30px 0;
+  color: #2c3e50;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -33,7 +42,8 @@
 
 .menu {
   display: flex;
-  padding: 50px 50px 0 50px;
+  align-items: center;
+  padding: 50px;
   gap: 25px;
 }
 
@@ -81,18 +91,19 @@
 
 .menu-box img {
   width: 90%;
-  height: 80%;
+  height: 70%;
+  border-radius: 20px;
   object-fit: cover;
 }
 
 .navbar {
   position: sticky;
   top: 0px;
-  background-color: white;
+  background: #f9f9f9;
   display: flex;
   align-items: center;
   padding: 15px;
-  border-bottom: solid #555;
+  border-bottom: solid rgb(179, 176, 176);
 }
 
 .nav_logo {
@@ -117,12 +128,55 @@
   margin: 0 auto;
 }
 
-.contact {
+.contact-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
   padding: 50px;
+}
+
+/* Left image */
+.contact-img {
+  width: 50%;
+}
+
+.contact-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Right content */
+.contact {
+  width: 50%;
+}
+
+.contact h2 {
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin: 8px 0;
+}
+
+.social {
+  margin-top: 20px;
+}
+
+.social a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 5px;
+}
+
+.social a:hover {
+  color: #0077cc;
 }
 
 footer {
   color: black;
+  background: #f9f9f9;
   text-align: center;
   padding: 20px;
 }
